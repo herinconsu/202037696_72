@@ -35,9 +35,31 @@ Cada integrante desarrollará sus contribuciones en
 una rama individual, registrando los cambios mediante
 commits descriptivos.
 
-El Líder de Integración gestionará la incorporación
-de los aportes a la rama principal (main).
+## Ejecución del proyecto
+
+Requisitos:
+
+- Python 3.12 o compatible.
+- Git.
+
+Clonar el repositorio:
+
+    git clone https://github.com/herinconsu/202037696_72.git
+    cd 202037696_72
+
+Ejecutar el sistema:
+
+    python -m src.main
+
+## Alcance del proyecto
+
+El software corresponde a una simulación académica de
+un sistema de gestión de energía solar fotovoltaica.
 
 ## Estado del proyecto
 
-En desarrollo.
+Integración de módulos finalizada.
+
+- Pruebas funcionales satisfactorias.
+- Auditoría PEP 8 sin infracciones reportadas.
+- Auditoría interna del repositorio realizada.
