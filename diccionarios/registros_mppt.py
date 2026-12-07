@@ -1,4 +1,3 @@
-
 """Tarea 3"""
 
 # PASO 1. DICCIONARIO ANIDADO CORREGIDO
